@@ -38,8 +38,8 @@
   },
   "devDependencies": {
     "install": "^0.13.0",
-    "npm": "^8.18.0",
+    "npm": "^12.2.3",
     "prettier": "2.7.1",
-    "react-router-dom": "^6.3.0"
-  }  
+    "react-router-dom": "^7.18.7"
+  }
 }
